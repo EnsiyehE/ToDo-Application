@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  background-color: #F7F5F1;
+}
+
+@layer components {
+  .label {
+    @apply block mb-1 text-lg font-medium text-gray-900;
+  }
+  .input {
+    @apply w-full border rounded px-2 py-1;
+  }
+  .table-header {
+    @apply border border-gray-300 px-4 py-2 text-center;
+  }
+  .table-header-r {
+    @apply max-sm:px-2 max-sm:py-1;
+  }
+  
+   .table-item {
+    @apply max-sm:px-2 max-sm:py-1  max-sm:text-center max-sm:wrap-break-word;
+  }
+  .table-button {
+    @apply text-white px-5 py-2 rounded-md min-w-[100px] text-center;
+  }
+   .table-button-r {
+    @apply max-sm:px-3 max-sm:py-1 max-sm:min-w-[50px] max-sm:text-sm max-sm:flex max-sm:justify-center max-sm:items-center;
+  }
+   .pagination-button {
+    @apply w-8 h-8 flex items-center justify-center border rounded;
+  }
+}

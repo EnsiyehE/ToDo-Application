@@ -1,0 +1,6 @@
+django
+djangorestframework
+django-filter
+pygments
+django-cors-headers
+waitress
